@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="180" viewBox="0 0 350 180">
+  <defs>
+    <clipPath id="barClip">
+      <rect x="28" y="62" width="294" height="10" rx="5"/>
+    </clipPath>
+  </defs>
+  <rect x="0.5" y="0.5" width="349" height="179" rx="8" fill="#0B1020" stroke="#2A3550"/>
+  <rect x="10" y="10" width="330" height="160" rx="6" fill="#121A2E"/>
+  <text x="28" y="40" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#E8B33D">Most Used Languages</text>
+  <rect x="28" y="48" width="34" height="3" rx="1.5" fill="#E8B33D"/>
+
+  <g clip-path="url(#barClip)">
+    <rect x="28" y="62" width="176" height="10" fill="#E34C26"/>
+    <rect x="204" y="62" width="59" height="10" fill="#3178C6"/>
+    <rect x="263" y="62" width="59" height="10" fill="#777BB4"/>
+  </g>
+
+  <g font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="13.5" fill="#EDE6D6">
+    <circle cx="33" cy="94" r="5" fill="#E34C26"/>
+    <text x="46" y="98">HTML</text>
+    <text x="322" y="98" text-anchor="end" font-weight="700">60.0%</text>
+
+    <circle cx="33" cy="116" r="5" fill="#3178C6"/>
+    <text x="46" y="120">TypeScript</text>
+    <text x="322" y="120" text-anchor="end" font-weight="700">20.0%</text>
+
+    <circle cx="33" cy="138" r="5" fill="#777BB4"/>
+    <text x="46" y="142">PHP</text>
+    <text x="322" y="142" text-anchor="end" font-weight="700">20.0%</text>
+  </g>
+
+  <text x="28" y="163" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="9" fill="#A79E8A">Share by primary language across 5 public repositories</text>
+</svg>
